@@ -1,0 +1,113 @@
+{
+ "els": [
+  {
+   "type": "chip",
+   "x": 1390,
+   "y": 160,
+   "w": 370,
+   "h": 64,
+   "text": "baseline.json",
+   "tone": "sky",
+   "at": "it becomes a baseline"
+  },
+  {
+   "type": "chip",
+   "x": 1390,
+   "y": 250,
+   "w": 370,
+   "h": 64,
+   "text": "--baseline",
+   "tone": "violet",
+   "at": "The next run can show"
+  },
+  {
+   "type": "chip",
+   "x": 1390,
+   "y": 340,
+   "w": 370,
+   "h": 64,
+   "text": "p99<+10%",
+   "tone": "gold",
+   "at": "Add an assert"
+  },
+  {
+   "type": "chip",
+   "x": 1390,
+   "y": 430,
+   "w": 370,
+   "h": 64,
+   "text": "errors<1%",
+   "tone": "gold",
+   "at": "errors must stay"
+  },
+  {
+   "type": "chip",
+   "x": 1390,
+   "y": 520,
+   "w": 370,
+   "h": 64,
+   "text": "fail \u2192 exit 1",
+   "tone": "coral",
+   "at": "If a check fails"
+  },
+  {
+   "type": "media",
+   "x": 160,
+   "y": 140,
+   "w": 1180,
+   "h": 664,
+   "src": "assets/media/c4-ci.mp4",
+   "trim": [
+    2.0,
+    35.6
+   ],
+   "hold": 4,
+   "at": 0.5,
+   "out": "For GitHub"
+  },
+  {
+   "type": "chip",
+   "x": 1390,
+   "y": 610,
+   "w": 370,
+   "h": 64,
+   "text": "p99 9 ms \u2192 944 ms",
+   "tone": "coral",
+   "at": "The comparison shows"
+  },
+  {
+   "type": "burst",
+   "x": 1000,
+   "y": 520,
+   "size": 280,
+   "word": "FAIL!",
+   "tone": "bad",
+   "at": "the check fails"
+  },
+  {
+   "type": "clear",
+   "at": "For GitHub"
+  },
+  {
+   "type": "code",
+   "x": 360,
+   "y": 170,
+   "w": 1200,
+   "size": 30,
+   "lang": "python",
+   "source": ".github/workflows/load.yml",
+   "code": "- uses: cloudy-native/whambam.dev@v1\n  with:\n    url: https://staging.example.com/health\n    args: -z 30s -c 20 --qps 200\n    assert: p99<250ms,errors<1%\n    baseline: baseline.json   # optional",
+   "at": "For GitHub",
+   "hl": [
+    {
+     "lines": [
+      5,
+      5
+     ],
+     "at": "and the checks",
+     "tone": "gold"
+    }
+   ]
+  }
+ ]
+}

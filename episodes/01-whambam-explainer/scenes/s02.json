@@ -1,0 +1,81 @@
+{
+ "els": [
+  {
+   "type": "bgword",
+   "text": "LATENCY",
+   "y": 520,
+   "size": 300
+  },
+  {
+   "type": "cards",
+   "y": 160,
+   "h": 180,
+   "cols": 2,
+   "title_size": 36,
+   "sub_size": 27,
+   "items": [
+    {
+     "title": "load test",
+     "sub": "lots of requests at once, to see how a service behaves under pressure",
+     "tone": "gold",
+     "at": "A load test sends"
+    },
+    {
+     "title": "throughput",
+     "sub": "requests handled per second",
+     "tone": "sky",
+     "at": "Throughput is how many"
+    },
+    {
+     "title": "concurrency",
+     "sub": "requests in flight at the same time; whambam calls each one a *worker*",
+     "tone": "violet",
+     "at": "Concurrency is how many"
+    },
+    {
+     "title": "latency",
+     "sub": "how long one request takes",
+     "tone": "mint",
+     "at": "And latency is how long"
+    }
+   ],
+   "out": "Latency is never one number"
+  },
+  {
+   "type": "statement",
+   "y": 170,
+   "size": 64,
+   "text": "Latency is never *one number*",
+   "at": "Latency is never one number"
+  },
+  {
+   "type": "box",
+   "x": 160,
+   "y": 350,
+   "w": 760,
+   "h": 230,
+   "title": "p50 \u00b7 the median",
+   "sub": "half of the requests are faster than this",
+   "tone": "mint",
+   "at": "The p fifty"
+  },
+  {
+   "type": "box",
+   "x": 1000,
+   "y": 350,
+   "w": 760,
+   "h": 230,
+   "title": "p99",
+   "sub": "99 in 100 are faster \u00b7 *1 in 100 is slower*",
+   "tone": "coral",
+   "at": "The p ninety-nine is the time"
+  },
+  {
+   "type": "statement",
+   "y": 660,
+   "size": 56,
+   "text": "that slow 1% is what your *busiest users* feel",
+   "at": "That slow one percent"
+  }
+ ]
+}

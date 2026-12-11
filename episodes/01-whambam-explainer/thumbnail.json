@@ -1,0 +1,26 @@
+{
+  "variants": [
+    {
+      "id": "a",
+      "kicker": "EXPLAINER",
+      "headline": "Your load test is",
+      "accent": "LYING TO YOU",
+      "sub": "find the knee live · numbers you can trust",
+      "image": "assets/media/thumb-knee.png",
+      "burst": "966 ms",
+      "burst_label": "THE REAL p99"
+    },
+    {
+      "id": "b",
+      "kicker": "EXPLAINER",
+      "headline": "Steer your load test",
+      "accent": "LIVE!",
+      "sub": "press ] until latency bends",
+      "image": "assets/media/thumb-knee.png",
+      "burst": "+10%",
+      "burst_label": "PER KEY PRESS"
+    }
+  ],
+  "chosen": "a",
+  "style_note": "An open question or a bold claim as the headline, a real terminal frame, one stat. Say plainly it is an explainer."
+}

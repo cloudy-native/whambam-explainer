@@ -1,0 +1,66 @@
+{
+  "title": "whambam: a load tester you can steer, and numbers you can trust",
+  "format": "landscape",
+  "wps": 2.5,
+  "lead": 0.4,
+  "tail": 1.8,
+  "mark": "whambam \u00b7 explainer",
+  "notes": "Script approved 2026-11-17; narrated with Fish (6213fa0a...).",
+  "scenes": [
+    {
+      "id": "s01",
+      "yt_chapter": "Intro"
+    },
+    {
+      "id": "s02",
+      "yt_chapter": "Four words you need"
+    },
+    {
+      "id": "s03",
+      "yt_chapter": "hey is retired"
+    },
+    {
+      "id": "s04",
+      "yt_chapter": "The dashboard"
+    },
+    {
+      "id": "s05",
+      "yt_chapter": "Steer the load live"
+    },
+    {
+      "id": "s06",
+      "yt_chapter": "Why the p99 lied: coordinated omission"
+    },
+    {
+      "id": "s07",
+      "yt_chapter": "A timetable you can change"
+    },
+    {
+      "id": "s08",
+      "yt_chapter": "Measuring one request"
+    },
+    {
+      "id": "s09",
+      "yt_chapter": "Baselines, asserts and CI"
+    },
+    {
+      "id": "s10",
+      "yt_chapter": "Benchmarks"
+    },
+    {
+      "id": "s11",
+      "yt_chapter": "Try it"
+    }
+  ],
+  "voice": {
+    "provider": "fish",
+    "style_tags": [
+      "[upbeat, confident]",
+      "[intrigued]",
+      "[bright, brisk]",
+      "[emphatic, punchy]",
+      "[warm, energetic]"
+    ],
+    "notes": "Approved 2026-11-17: same voice and tags as the Shorts."
+  }
+}

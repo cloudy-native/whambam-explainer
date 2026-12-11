@@ -1,0 +1,93 @@
+{
+ "els": [
+  {
+   "type": "bgword",
+   "text": "WHAM!",
+   "y": 300,
+   "size": 420
+  },
+  {
+   "type": "chip",
+   "x": 470,
+   "y": 190,
+   "w": 420,
+   "h": 120,
+   "size": 64,
+   "text": "FREE",
+   "tone": "mint",
+   "at": "free"
+  },
+  {
+   "type": "chip",
+   "x": 950,
+   "y": 190,
+   "w": 500,
+   "h": 120,
+   "size": 56,
+   "text": "OPEN SOURCE",
+   "tone": "sun",
+   "at": "open source"
+  },
+  {
+   "type": "strip",
+   "x": 470,
+   "y": 380,
+   "w": 310,
+   "h": 84,
+   "gap": 20,
+   "size": 36,
+   "tokens": [
+    "macOS",
+    "Linux",
+    "Windows"
+   ],
+   "tone": "sky",
+   "at": "macOS, Linux and Windows"
+  },
+  {
+   "type": "chip",
+   "x": 1460,
+   "y": 390,
+   "w": 300,
+   "h": 64,
+   "size": 24,
+   "text": "x86_64 \u00b7 ARM64",
+   "tone": "muted",
+   "at": "macOS, Linux and Windows",
+   "delay": 0.8
+  },
+  {
+   "type": "chip",
+   "x": 470,
+   "y": 520,
+   "w": 980,
+   "h": 70,
+   "size": 30,
+   "text": "brew install cloudy-native/whambam/whambam",
+   "tone": "white",
+   "at": "installs with one command"
+  },
+  {
+   "type": "text",
+   "x": 160,
+   "y": 620,
+   "w": 1600,
+   "align": "center",
+   "size": 30,
+   "color": "muted",
+   "text": "point it at *your own* test server",
+   "at": "Point it at a test server"
+  },
+  {
+   "type": "clear",
+   "at": "Everything you need"
+  },
+  {
+   "type": "statement",
+   "y": 330,
+   "size": 170,
+   "text": "*whambam.dev*",
+   "at": "whambam dot dev"
+  }
+ ]
+}

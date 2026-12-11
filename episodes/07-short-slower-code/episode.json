@@ -1,0 +1,26 @@
+{
+  "title": "Short: whambam is also a GitHub Action",
+  "format": "vertical",
+  "wps": 2.5,
+  "lead": 0.4,
+  "tail": 2.5,
+  "scenes": [
+    {
+      "id": "s01"
+    }
+  ],
+  "mark": "whambam \u00b7 situations",
+  "voice": {
+    "provider": "fish",
+    "style_tags": [
+      "[upbeat, confident]",
+      "[intrigued]",
+      "[bright, brisk]",
+      "[emphatic, punchy]",
+      "[warm, energetic]"
+    ],
+    "notes": "Approved 2026-11-17: the upbeat explainer clone with a light rotation of style tags."
+  },
+  "notes": "Draft 3 (2026-11-18): Action-first, with real github.com captures. Narrated with Fish (6213fa0a...).",
+  "repo_url": "https://github.com/cloudy-native/whambam.dev"
+}

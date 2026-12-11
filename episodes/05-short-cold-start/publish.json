@@ -1,0 +1,25 @@
+{
+  "title": "Why Your First Load Test Looks So Bad #Shorts",
+  "description": "Servers start cold: empty caches, connection pools still filling, code not optimized yet. In the first five seconds after this demo server started, p99 was 158 ms. Once warm, the same test measured 9 ms, 17 times faster with nothing changed. Run long enough to see the warm-up.\n\nFree and open source for macOS, Linux and Windows: https://whambam.dev\nSource: {repo_url}\nFull explainer: https://youtu.be/x9BF5ERe7Tw\n\nThe numbers and terminal clips are from real runs. The narration uses an AI clone of the creator's own voice.\n\n#Shorts #LoadTesting #Performance",
+  "tags": [
+    "cold start",
+    "warm up",
+    "p99 latency",
+    "benchmarking",
+    "whambam",
+    "load testing",
+    "performance testing",
+    "latency",
+    "open source",
+    "rust",
+    "devops",
+    "sre",
+    "Shorts"
+  ],
+  "video": "out/05-short-cold-start-VOICE.mp4",
+  "captions": "out/05-short-cold-start.en.srt",
+  "thumbnail": "out/cover.png",
+  "privacy": "private",
+  "category": 28,
+  "synthetic_voice": true
+}

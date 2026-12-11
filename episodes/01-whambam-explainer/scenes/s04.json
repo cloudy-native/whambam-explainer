@@ -1,0 +1,171 @@
+{
+ "els": [
+  {
+   "type": "media",
+   "x": 160,
+   "y": 140,
+   "w": 1180,
+   "h": 664,
+   "src": "assets/media/c1-dashboard.mp4",
+   "trim": [
+    0,
+    12.0
+   ],
+   "hold": 33,
+   "at": "Here it is running"
+  },
+  {
+   "type": "chip",
+   "x": 1390,
+   "y": 160,
+   "w": 370,
+   "h": 64,
+   "text": "-z 30s \u00b7 -c 50",
+   "tone": "white",
+   "at": "thirty seconds"
+  },
+  {
+   "type": "chip",
+   "x": 1390,
+   "y": 250,
+   "w": 370,
+   "h": 64,
+   "text": "10 frames / second",
+   "tone": "muted",
+   "at": "The dashboard updates"
+  },
+  {
+   "type": "camera",
+   "at": "On the left",
+   "zoom": 0.15,
+   "origin": "25% 35%",
+   "reset": "Underneath"
+  },
+  {
+   "type": "chip",
+   "x": 1390,
+   "y": 340,
+   "w": 370,
+   "h": 64,
+   "text": "THROUGHPUT",
+   "tone": "sky",
+   "at": "On the left"
+  },
+  {
+   "type": "chip",
+   "x": 1390,
+   "y": 430,
+   "w": 370,
+   "h": 64,
+   "text": "LATENCY",
+   "tone": "gold",
+   "at": "In the middle"
+  },
+  {
+   "type": "chip",
+   "x": 1390,
+   "y": 520,
+   "w": 370,
+   "h": 64,
+   "text": "DATA \u00b7 ERRORS",
+   "tone": "violet",
+   "at": "On the right"
+  },
+  {
+   "type": "chip",
+   "x": 1390,
+   "y": 610,
+   "w": 370,
+   "h": 64,
+   "text": "ONE TIMELINE",
+   "tone": "mint",
+   "at": "Underneath"
+  },
+  {
+   "type": "media",
+   "x": 160,
+   "y": 140,
+   "w": 1180,
+   "h": 664,
+   "src": "assets/media/c1-dashboard.mp4",
+   "trim": [
+    13.2,
+    15.6
+   ],
+   "at": "Tab two"
+  },
+  {
+   "type": "media",
+   "x": 160,
+   "y": 140,
+   "w": 1180,
+   "h": 664,
+   "src": "assets/media/c1-dashboard.mp4",
+   "trim": [
+    20.4,
+    23.4
+   ],
+   "at": "tab three"
+  },
+  {
+   "type": "media",
+   "x": 160,
+   "y": 140,
+   "w": 1180,
+   "h": 664,
+   "src": "assets/media/c1-dashboard.mp4",
+   "trim": [
+    27.2,
+    29.8
+   ],
+   "hold": 8,
+   "at": "Press q"
+  },
+  {
+   "type": "chip",
+   "x": 1390,
+   "y": 700,
+   "w": 370,
+   "h": 64,
+   "text": "hey-style report",
+   "tone": "white",
+   "at": "Press q"
+  },
+  {
+   "type": "key",
+   "x": 1180,
+   "y": 620,
+   "label": "2",
+   "caption": "charts",
+   "at": "Tab two",
+   "presses": [
+    "Tab two"
+   ],
+   "out": "tab three"
+  },
+  {
+   "type": "key",
+   "x": 1180,
+   "y": 620,
+   "label": "3",
+   "caption": "status",
+   "at": "tab three",
+   "presses": [
+    "tab three"
+   ],
+   "out": "Press q"
+  },
+  {
+   "type": "key",
+   "x": 1180,
+   "y": 620,
+   "label": "q",
+   "caption": "quit",
+   "at": "Press q",
+   "presses": [
+    "Press q"
+   ],
+   "out": "same style as hey"
+  }
+ ]
+}

@@ -1,0 +1,264 @@
+/* whambam explainer look: "comic impact".
+   Ink-purple ground with a faint halftone, whambam.dev's magenta -> violet gradient for emphasis, comic panels with
+   light outlines and a hard offset shadow, and starburst "WHAM!" / "BAM!" impacts on the beats that earn them.
+   Bricolage Grotesque for words, Bangers for impact words, JetBrains Mono for numbers, flags and code.
+   Inlined into every scene by tools/build.py. Rules prefixed with the landscape or vertical root selector apply to that format only
+   (build.py keeps the right ones, so never write those selectors inside a comment).
+
+   Colour roles: pop (magenta) = whambam and emphasis; violet = second accent; good (acid lime) = healthy, pass;
+   bad (hot orange) = stalls, regressions, fail; info (cyan) = data, charts; sun (comic yellow) = impact bursts only.
+   The old AlphaReversi names (gold, mint, coral, sky, felt) are aliases so the shared tools keep working. */
+@import url("https://fonts.googleapis.com/css2?family=Bangers&family=Bricolage+Grotesque:wght@400;600;700;800&family=JetBrains+Mono:wght@500;600;700;800&display=swap");
+#root {
+  --ground: #0c0814;
+  --panel: #171022;
+  --panel2: #211631;
+  --line: #3a2a4f;
+  --outline: #f3ecff;
+  --text: #fbf7ff;
+  --muted: #a99bbd;
+  --pop: #ff1cf7;
+  --violet: #b249f8;
+  --good: #c6ff3d;
+  --bad: #ff5a36;
+  --info: #3de0ff;
+  --sun: #ffd23f;
+  --ink: #050308;
+  --grad: linear-gradient(180deg, #ff1cf7 0%, #b249f8 100%);
+  --sans: "Bricolage Grotesque", sans-serif;
+  --display: "Bangers", "Bricolage Grotesque", sans-serif;
+  --mono: "JetBrains Mono", monospace;
+  /* aliases for the shared tools */
+  --gold: var(--pop);
+  --mint: var(--good);
+  --coral: var(--bad);
+  --sky: var(--info);
+  --felt: var(--panel2);
+  --grid: var(--line);
+}
+#root {
+  position: absolute;
+  inset: 0;
+  font-family: var(--sans);
+  color: var(--text);
+  background: var(--ground);
+}
+#root * {
+  box-sizing: border-box;
+}
+.abs {
+  position: absolute;
+}
+em {
+  font-style: normal;
+  background: var(--grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* halftone dots: ground texture, and the shading inside impact bursts */
+.halftone {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(rgba(178, 73, 248, 0.16) 1.6px, transparent 2px);
+  background-size: 22px 22px;
+  -webkit-mask-image: radial-gradient(ellipse 80% 70% at 70% 30%, #000 0%, transparent 75%);
+  mask-image: radial-gradient(ellipse 80% 70% at 70% 30%, #000 0%, transparent 75%);
+}
+
+/* running header: section pill on the left, series mark on the right */
+.tag {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font: 600 28px/1 var(--mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.tag b {
+  display: inline-flex;
+  align-items: center;
+  height: 40px;
+  padding: 0 16px;
+  border: 3px solid var(--ink);
+  border-radius: 8px;
+  background: var(--sun);
+  color: var(--ink);
+  font: 400 30px/1 var(--display);
+  letter-spacing: 0.06em;
+  transform: rotate(-2deg);
+  box-shadow: 4px 4px 0 var(--pop);
+}
+.mark {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font: 600 20px/1 var(--mono);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.mark i {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  background: var(--grad);
+  clip-path: polygon(50% 0, 62% 35%, 100% 38%, 70% 60%, 80% 100%, 50% 76%, 20% 100%, 30% 60%, 0 38%, 38% 35%);
+  margin-right: 6px;
+}
+#root.L .tag { left: 96px; top: 52px; }
+#root.L .mark { right: 96px; top: 62px; }
+#root.V .tag { left: 72px; top: 150px; font-size: 30px; }
+#root.V .mark { left: 72px; top: 96px; font-size: 22px; }
+
+/* labels, chips, comic panels, notes */
+.lbl {
+  position: absolute;
+  font: 600 24px/1.2 var(--mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.chip {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border: 3px solid var(--outline);
+  border-radius: 10px;
+  background: var(--panel);
+  color: var(--text);
+  box-shadow: 5px 5px 0 var(--pop);
+}
+.panel {
+  position: absolute;
+  border: 3px solid var(--outline);
+  border-radius: 14px;
+  background: var(--panel);
+  box-shadow: 9px 9px 0 var(--violet);
+}
+.note {
+  position: absolute;
+  font: 400 30px/1.35 var(--sans);
+  color: var(--text);
+}
+
+/* impact burst: comic starburst with a word in it. Use sparingly (see STYLE.md). */
+.burst {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--sun);
+  clip-path: polygon(50% 0, 59% 22%, 80% 6%, 76% 30%, 100% 28%, 82% 47%, 98% 66%, 74% 66%, 80% 92%, 59% 76%, 50% 100%, 40% 77%,
+    18% 94%, 24% 67%, 0 70%, 17% 49%, 0 28%, 25% 31%, 20% 6%, 41% 22%);
+  filter: drop-shadow(6px 6px 0 var(--ink));
+}
+.burst.bad { background: var(--bad); }
+.burst.pop { background: var(--pop); }
+.burst span {
+  font: 400 1em/0.9 var(--display);
+  letter-spacing: 0.02em;
+  color: var(--ink);
+  transform: rotate(-6deg);
+  -webkit-text-stroke: 0;
+}
+/* speed lines behind a burst or a big number */
+.speed {
+  position: absolute;
+  pointer-events: none;
+  background: repeating-conic-gradient(from 0deg, rgba(255, 28, 247, 0.18) 0deg 2deg, transparent 2deg 9deg);
+  -webkit-mask-image: radial-gradient(circle, transparent 22%, #000 40%, transparent 72%);
+  mask-image: radial-gradient(circle, transparent 22%, #000 40%, transparent 72%);
+}
+
+/* terminal clip frame for the real vhs recordings */
+.term {
+  position: absolute;
+  overflow: hidden;
+  border: 3px solid var(--outline);
+  border-radius: 14px;
+  background: #0b0712;
+  box-shadow: 10px 10px 0 var(--pop);
+}
+.term video,
+.term img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* bar chart rows */
+.bar-track {
+  position: absolute;
+  border-radius: 8px;
+  background: rgba(169, 155, 189, 0.12);
+}
+.bar-fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  border-radius: 8px;
+  transform-origin: left center;
+}
+
+/* subtitles. Landscape: title-safe bottom band. Vertical: above the Shorts UI. Comic caption boxes. */
+.sub {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--text);
+  opacity: 0;
+}
+.sub span {
+  padding: 8px 20px;
+  border-radius: 8px;
+  background: rgba(5, 3, 8, 0.86);
+  box-shadow: inset 4px 0 0 var(--pop);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+#root.L .sub {
+  left: 192px;
+  width: 1536px;
+  top: 880px;
+  height: 92px;
+  font: 600 36px/1.45 var(--sans);
+}
+#root.V .sub {
+  left: 70px;
+  width: 940px;
+  top: 1330px;
+  height: 200px;
+  font: 700 46px/1.45 var(--sans);
+}
+
+/* ambient glow behind each scene: blooms in, breathes a little (magenta instead of AlphaReversi's gold) */
+.lvglow { position: absolute; border-radius: 50%; background: radial-gradient(circle, rgba(255, 28, 247, 0.2), rgba(178, 73, 248, 0) 62%); opacity: 0; pointer-events: none; }
+
+/* camera rig (build.py): three nested full-frame wrappers so entry/exit, drift and punch-ins never fight */
+.cam { position: absolute; inset: 0; }
+.yt-cm-defocus { position: absolute; inset: 0; pointer-events: none; opacity: 0; backdrop-filter: blur(7px); -webkit-backdrop-filter: blur(7px);
+  -webkit-mask-image: radial-gradient(ellipse 62% 58% at 50% 50%, transparent 58%, rgba(0, 0, 0, 0.85) 92%);
+  mask-image: radial-gradient(ellipse 62% 58% at 50% 50%, transparent 58%, rgba(0, 0, 0, 0.85) 92%); }
+
+/* 3D keyboard key (dsl key element, Shorts): a chunky cap with visible depth that dips when pressed */
+.keywrap { perspective: 700px; }
+.keycap { position: absolute; inset: 0; border: 4px solid var(--ink); border-radius: 18px; text-align: center; font-family: var(--mono);
+  font-weight: 800; color: var(--ink); background: linear-gradient(180deg, #ffe27a 0%, var(--sun) 55%, #f2bf20 100%);
+  transform: rotateX(22deg); transform-origin: 50% 100%; box-shadow: 0 12px 0 #b38f1c, 10px 22px 0 #ff1cf7; }
+.keyplus { position: absolute; text-align: center; padding: 6px 0; border-radius: 10px; background: var(--ink); font: 400 44px/1 var(--display);
+  color: var(--good); letter-spacing: 0.03em; opacity: 0; }
+.keylbl { position: absolute; text-align: center; font: 600 24px/1.1 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }

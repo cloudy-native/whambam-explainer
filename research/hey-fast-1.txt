@@ -1,0 +1,47 @@
+
+Summary:
+  Total:	10.0004 secs
+  Slowest:	2.0222 secs
+  Fastest:	0.0000 secs
+  Average:	0.0004 secs
+  Requests/sec:	139992.0908
+  
+  Total data:	39157664 bytes
+  Size/request:	39 bytes
+
+Response time histogram:
+  0.000 [1]	|
+  0.202 [999976]	|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  0.404 [2]	|
+  0.607 [0]	|
+  0.809 [1]	|
+  1.011 [0]	|
+  1.213 [0]	|
+  1.416 [1]	|
+  1.618 [0]	|
+  1.820 [2]	|
+  2.022 [17]	|
+
+
+Latency distribution:
+  10%% in 0.0001 secs
+  25%% in 0.0001 secs
+  50%% in 0.0002 secs
+  75%% in 0.0004 secs
+  90%% in 0.0006 secs
+  95%% in 0.0007 secs
+  99%% in 0.0012 secs
+
+Details (average, fastest, slowest):
+  DNS+dialup:	0.0000 secs, 0.0000 secs, 0.0659 secs
+  DNS-lookup:	0.0000 secs, 0.0000 secs, 0.0000 secs
+  req write:	0.0000 secs, 0.0000 secs, 0.0126 secs
+  resp wait:	0.0003 secs, 0.0000 secs, 1.9569 secs
+  resp read:	0.0001 secs, 0.0000 secs, 0.0249 secs
+
+Status code distribution:
+  [200]	1000000 responses
+
+Error distribution:
+  [1495]	Get "http://127.0.0.1:8081/": dial tcp 127.0.0.1:8081: connect: can't assign requested address
+

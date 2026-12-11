@@ -1,0 +1,25 @@
+{
+  "title": "Practise Load Testing on a Server Built to Break #Shorts",
+  "description": "whambam's repo includes a demo server that misbehaves on purpose: freezes, rate limits, cold starts, slow bodies and slower code. You need Rust to run it and whambam to test it.\n\ngit clone https://github.com/cloudy-native/whambam.dev\ncd whambam.dev\ncargo run --release -p test-utils --bin demo-server -- 8095 --stall\n\nThen, in another terminal:\nwhambam http://localhost:8095 -z 14s --qps 500\n\nList every mode with --help.\n\nFree and open source for macOS, Linux and Windows: https://whambam.dev\nSource: {repo_url}\nFull explainer: https://youtu.be/x9BF5ERe7Tw\n\nThe numbers and terminal clips are from real runs. The narration uses an AI clone of the creator's own voice.\n\n#Shorts #LoadTesting #Performance",
+  "tags": [
+    "demo server",
+    "learn load testing",
+    "cargo",
+    "tutorial",
+    "whambam",
+    "load testing",
+    "performance testing",
+    "latency",
+    "open source",
+    "rust",
+    "devops",
+    "sre",
+    "Shorts"
+  ],
+  "video": "out/08-short-practice-server-VOICE.mp4",
+  "captions": "out/08-short-practice-server.en.srt",
+  "thumbnail": "out/cover.png",
+  "privacy": "private",
+  "category": 28,
+  "synthetic_voice": true
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Short: cold start",
+  "format": "vertical",
+  "wps": 2.5,
+  "lead": 0.4,
+  "tail": 2.5,
+  "scenes": [
+    {
+      "id": "s01"
+    }
+  ],
+  "mark": "whambam \u00b7 situations",
+  "voice": {
+    "provider": "fish",
+    "style_tags": [
+      "[upbeat, confident]",
+      "[intrigued]",
+      "[bright, brisk]",
+      "[emphatic, punchy]",
+      "[warm, energetic]"
+    ],
+    "notes": "Approved 2026-11-17: the upbeat explainer clone with a light rotation of style tags."
+  },
+  "notes": "Script approved 2026-11-18; narrated with Fish (6213fa0a...).",
+  "repo_url": "https://github.com/cloudy-native/whambam.dev"
+}

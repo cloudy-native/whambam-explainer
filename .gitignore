@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+
+# Secrets / credentials
+.env
+.env.*
+.youtube/
+client_secret*.json
+
+# Build output and caches
+**/out/
+**/node_modules/
+**/snap-review/
+**/compositions/
+episodes/*/index.html
+.hyperframes/
+**/.hyperframes/
+__pycache__/
+*.pyc
+*.log
+captures/out/.*.tape
+
+# Media (recorded/rendered) — kept on disk, not in git
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aif
+*.aiff
+captures/out/
+**/assets/narration/
+**/assets/media/_cut/
+
+# Local settings
+.claude/settings.local.json

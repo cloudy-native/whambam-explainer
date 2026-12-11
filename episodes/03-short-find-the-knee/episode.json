@@ -1,0 +1,25 @@
+{
+  "title": "Short: find the knee, live",
+  "format": "vertical",
+  "wps": 2.5,
+  "lead": 0.4,
+  "tail": 2.5,
+  "mark": "whambam \u00b7 explainer short",
+  "notes": "Script approved 2026-11-17; narrated with Fish (6213fa0a...).",
+  "scenes": [
+    {
+      "id": "s01"
+    }
+  ],
+  "voice": {
+    "provider": "fish",
+    "style_tags": [
+      "[upbeat, confident]",
+      "[intrigued]",
+      "[bright, brisk]",
+      "[emphatic, punchy]",
+      "[warm, energetic]"
+    ],
+    "notes": "Approved 2026-11-17: the upbeat explainer clone with a light rotation of style tags."
+  }
+}

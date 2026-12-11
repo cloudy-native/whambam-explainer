@@ -1,0 +1,103 @@
+{
+ "els": [
+  {
+   "type": "code",
+   "x": 160,
+   "y": 140,
+   "w": 1180,
+   "size": 24,
+   "source": "src/engine/schedule.rs",
+   "code": "/// Claim the next request slot, or None when the budget is spent.\npub fn claim(&self) -> Option<usize> {\n    let k = self.next.fetch_add(1, Ordering::Relaxed);\n    // ...budget check\n}\n/// Slot k is due at base_t + (k - base_k) / qps\nfn due(&self, k: usize) -> Instant { ... }\n/// Change the rate from now: re-time every slot not yet due.\npub fn set_global_rate(&self, qps: f64, now: Instant) {\n    // new segment from the first slot not yet due, at `now`\n    *guard = Some(Segment { base_k, base_t: now, qps });\n    self.retimed.send_replace(()); // wake sleeping workers\n}",
+   "at": "Here's how that works",
+   "hl": [
+    {
+     "lines": [
+      2,
+      3
+     ],
+     "at": "each one claims the next",
+     "out": "With a target rate"
+    },
+    {
+     "lines": [
+      6,
+      7
+     ],
+     "at": "With a target rate",
+     "out": "The live controls"
+    },
+    {
+     "lines": [
+      9,
+      11
+     ],
+     "at": "So the schedule starts",
+     "out": "and wakes every"
+    },
+    {
+     "lines": [
+      12,
+      12
+     ],
+     "at": "and wakes every",
+     "tone": "mint"
+    }
+   ]
+  },
+  {
+   "type": "chip",
+   "x": 1390,
+   "y": 180,
+   "w": 370,
+   "h": 80,
+   "size": 30,
+   "text": "one atomic add",
+   "tone": "gold",
+   "at": "a single atomic add"
+  },
+  {
+   "type": "chip",
+   "x": 1390,
+   "y": 300,
+   "w": 370,
+   "h": 80,
+   "size": 30,
+   "text": "due = k / rate",
+   "tone": "sky",
+   "at": "slot k is due"
+  },
+  {
+   "type": "chip",
+   "x": 1390,
+   "y": 420,
+   "w": 370,
+   "h": 100,
+   "size": 28,
+   "text": "late? the wait\ncounts as latency",
+   "tone": "coral",
+   "at": "goes out late"
+  },
+  {
+   "type": "chip",
+   "x": 1390,
+   "y": 560,
+   "w": 370,
+   "h": 80,
+   "size": 30,
+   "text": "new segment",
+   "tone": "violet",
+   "at": "starts a new segment"
+  },
+  {
+   "type": "chip",
+   "x": 1390,
+   "y": 680,
+   "w": 370,
+   "h": 80,
+   "size": 30,
+   "text": "tested \u2713",
+   "tone": "mint",
+   "at": "a test that proves it"
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "els": [
+  {
+   "type": "media",
+   "x": 160,
+   "y": 140,
+   "w": 1180,
+   "h": 664,
+   "src": "assets/media/c2-steer.mp4",
+   "trim": [
+    0.0,
+    27.5
+   ],
+   "hold": 2,
+   "at": 0.4
+  },
+  {
+   "type": "media",
+   "x": 160,
+   "y": 140,
+   "w": 1180,
+   "h": 664,
+   "src": "assets/media/c2-steer.mp4",
+   "trim": [
+    34.0,
+    50.1
+   ],
+   "at": 28.95
+  },
+  {
+   "type": "text",
+   "x": 160,
+   "y": 820,
+   "w": 1180,
+   "font": "mono",
+   "size": 20,
+   "color": "muted",
+   "text": "REAL RECORDING \u00b7 TRIMMED",
+   "at": 0.6
+  },
+  {
+   "type": "chip",
+   "x": 1390,
+   "y": 160,
+   "w": 370,
+   "h": 64,
+   "text": "--qps 1000 \u00b7 -c 20",
+   "tone": "white",
+   "at": "This test starts"
+  },
+  {
+   "type": "text",
+   "x": 1390,
+   "y": 250,
+   "w": 370,
+   "font": "mono",
+   "size": 24,
+   "color": "muted",
+   "text": "RATE",
+   "at": "I press the right bracket"
+  },
+  {
+   "type": "key",
+   "x": 1430,
+   "y": 290,
+   "label": "[",
+   "caption": "\u221210%",
+   "at": "the left bracket",
+   "presses": [
+    "the left bracket"
+   ]
+  },
+  {
+   "type": "key",
+   "x": 1600,
+   "y": 290,
+   "label": "]",
+   "caption": "+10%",
+   "plus": "+10%",
+   "at": "I press the right bracket",
+   "presses": [
+    8.7,
+    10.9,
+    13.1,
+    15.3,
+    17.5,
+    19.7,
+    21.9,
+    24.1,
+    26.3,
+    29.65,
+    31.85
+   ]
+  },
+  {
+   "type": "text",
+   "x": 1390,
+   "y": 460,
+   "w": 370,
+   "font": "mono",
+   "size": 24,
+   "color": "muted",
+   "text": "WORKERS",
+   "at": "The plus and minus"
+  },
+  {
+   "type": "key",
+   "x": 1430,
+   "y": 500,
+   "label": "\u2212",
+   "caption": "\u221210%",
+   "at": "The plus and minus",
+   "presses": [
+    "the same for the number"
+   ]
+  },
+  {
+   "type": "key",
+   "x": 1600,
+   "y": 500,
+   "label": "+",
+   "caption": "+10%",
+   "at": "The plus and minus",
+   "presses": [
+    "the number of workers"
+   ]
+  },
+  {
+   "type": "ticker",
+   "x": 1390,
+   "y": 690,
+   "w": 370,
+   "h": 70,
+   "label": "RATE",
+   "unit": "/s",
+   "values": [
+    "1,000",
+    "1,100",
+    "1,210",
+    "1,331",
+    "1,464",
+    "1,611",
+    "1,772",
+    "1,949",
+    "2,144",
+    "2,358",
+    "3,138",
+    "3,452",
+    "3,797"
+   ],
+   "times": [
+    8.7,
+    10.9,
+    13.1,
+    15.3,
+    17.5,
+    19.7,
+    21.9,
+    24.1,
+    26.3,
+    28.95,
+    29.65,
+    31.85
+   ],
+   "at": "Every change is marked"
+  },
+  {
+   "type": "chip",
+   "x": 1390,
+   "y": 780,
+   "w": 370,
+   "h": 64,
+   "text": "FLAT to ~2,000/s",
+   "tone": "mint",
+   "at": "Up to about two thousand",
+   "out": "Past that it bends"
+  },
+  {
+   "type": "burst",
+   "x": 900,
+   "y": 470,
+   "size": 300,
+   "word": "BAM!",
+   "tone": "bad",
+   "at": "Past that it bends"
+  },
+  {
+   "type": "camera",
+   "at": "That bend is called",
+   "zoom": 0.12,
+   "origin": "40% 60%",
+   "reset": "Finding it used"
+  },
+  {
+   "type": "chip",
+   "x": 1390,
+   "y": 780,
+   "w": 370,
+   "h": 64,
+   "size": 34,
+   "text": "THE KNEE",
+   "tone": "sun",
+   "at": "That bend is called"
+  }
+ ]
+}

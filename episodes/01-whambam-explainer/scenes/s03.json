@@ -1,0 +1,93 @@
+{
+ "els": [
+  {
+   "type": "bgword",
+   "text": "hey",
+   "y": 300,
+   "size": 420
+  },
+  {
+   "type": "code",
+   "x": 160,
+   "y": 150,
+   "w": 1100,
+   "size": 26,
+   "lang": "python",
+   "source": "terminal",
+   "code": "$ brew info hey\n==> hey: stable 0.1.4 (bottled)\nHTTP load generator, ApacheBench (ab) replacement\nDeprecated because it is not maintained upstream!",
+   "at": "For years my go-to tool",
+   "hl": [
+    {
+     "lines": [
+      4,
+      4
+     ],
+     "at": "no longer maintained",
+     "tone": "coral"
+    }
+   ],
+   "out": "There are plenty"
+  },
+  {
+   "type": "chip",
+   "x": 1330,
+   "y": 230,
+   "w": 430,
+   "h": 80,
+   "text": "written in Go",
+   "tone": "sky",
+   "at": "written in Go",
+   "out": "There are plenty"
+  },
+  {
+   "type": "strip",
+   "x": 300,
+   "y": 300,
+   "w": 150,
+   "h": 84,
+   "gap": 24,
+   "size": 38,
+   "tokens": [
+    "-n",
+    "-c",
+    "-z",
+    "-q",
+    "-m",
+    "-H",
+    "-d"
+   ],
+   "tone": "gold",
+   "label": "SAME FLAGS AS HEY",
+   "at": "and its flags",
+   "out": "three things hey never had"
+  },
+  {
+   "type": "list",
+   "x": 160,
+   "y": 470,
+   "w": 1600,
+   "size": 40,
+   "gap": 84,
+   "items": [
+    {
+     "text": "a live view of what's happening",
+     "tone": "sky",
+     "mark": "1",
+     "at": "a live view"
+    },
+    {
+     "text": "change the load *without starting over*",
+     "tone": "gold",
+     "mark": "2",
+     "at": "a way to change"
+    },
+    {
+     "text": "latency numbers I could *trust*",
+     "tone": "mint",
+     "mark": "3",
+     "at": "latency numbers I could trust"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "els": [
+  {
+   "type": "bgword",
+   "text": "HONEST",
+   "y": 560,
+   "size": 300
+  },
+  {
+   "type": "flow",
+   "y": 160,
+   "h": 150,
+   "gap": 60,
+   "title_size": 30,
+   "sub_size": 24,
+   "items": [
+    {
+     "title": "send",
+     "sub": "request out",
+     "tone": "white",
+     "at": "Latency runs from sending"
+    },
+    {
+     "title": "headers",
+     "sub": "not the end",
+     "tone": "muted",
+     "at": "not just the headers"
+    },
+    {
+     "title": "body",
+     "sub": "counted as it streams",
+     "tone": "sky",
+     "at": "The body is counted"
+    },
+    {
+     "title": "last byte",
+     "sub": "latency stops here",
+     "tone": "gold",
+     "at": "reading the last byte"
+    }
+   ],
+   "out": "Failures are sorted"
+  },
+  {
+   "type": "strip",
+   "x": 160,
+   "y": 390,
+   "w": 300,
+   "h": 60,
+   "gap": 25,
+   "size": 24,
+   "tokens": [
+    "timeout",
+    "dns",
+    "connection_refused",
+    "connection_closed",
+    "tls"
+   ],
+   "tone": "coral",
+   "label": "10 ERROR KINDS",
+   "at": "Failures are sorted",
+   "out": "Every latency goes"
+  },
+  {
+   "type": "strip",
+   "x": 160,
+   "y": 470,
+   "w": 300,
+   "h": 60,
+   "gap": 25,
+   "size": 24,
+   "tokens": [
+    "connect",
+    "redirect",
+    "body",
+    "request",
+    "other"
+   ],
+   "tone": "coral",
+   "at": "like timeout",
+   "out": "Every latency goes"
+  },
+  {
+   "type": "box",
+   "x": 160,
+   "y": 380,
+   "w": 760,
+   "h": 200,
+   "title": "HDR histogram",
+   "sub": "1 \u00b5s to 1 hour \u00b7 3 significant digits \u00b7 *every* request, not a sample",
+   "tone": "mint",
+   "at": "Every latency goes"
+  },
+  {
+   "type": "box",
+   "x": 1000,
+   "y": 380,
+   "w": 760,
+   "h": 200,
+   "title": "batches of \u2264 512",
+   "sub": "workers send results down a channel; one collector records them",
+   "tone": "violet",
+   "at": "workers never touch"
+  }
+ ]
+}

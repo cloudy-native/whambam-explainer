@@ -1,0 +1,25 @@
+{
+  "title": "4 ms or 369 ms? The Slow Body Trap #Shorts",
+  "description": "Time to first byte can look great while users wait. Here curl sees the first byte after 4 ms, but the whole response takes 369 ms because the body trickles in. whambam times every request to the last byte, so its median is 363 ms.\n\nFree and open source for macOS, Linux and Windows: https://whambam.dev\nSource: {repo_url}\nFull explainer: https://youtu.be/x9BF5ERe7Tw\n\nThe numbers and terminal clips are from real runs. The narration uses an AI clone of the creator's own voice.\n\n#Shorts #LoadTesting #Performance",
+  "tags": [
+    "time to first byte",
+    "TTFB",
+    "web performance",
+    "curl",
+    "whambam",
+    "load testing",
+    "performance testing",
+    "latency",
+    "open source",
+    "rust",
+    "devops",
+    "sre",
+    "Shorts"
+  ],
+  "video": "out/06-short-slow-body-VOICE.mp4",
+  "captions": "out/06-short-slow-body.en.srt",
+  "thumbnail": "out/cover.png",
+  "privacy": "private",
+  "category": 28,
+  "synthetic_voice": true
+}

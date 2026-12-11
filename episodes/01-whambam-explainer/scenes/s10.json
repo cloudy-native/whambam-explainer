@@ -1,0 +1,129 @@
+{
+ "els": [
+  {
+   "type": "text",
+   "x": 160,
+   "y": 150,
+   "w": 1600,
+   "font": "mono",
+   "size": 24,
+   "color": "muted",
+   "text": "ONE LAPTOP \u00b7 APPLE M3 \u00b7 SERVER AND TOOL ON THE SAME MACHINE \u00b7 50 CONNECTIONS",
+   "at": "all on one laptop"
+  },
+  {
+   "type": "text",
+   "x": 160,
+   "y": 220,
+   "w": 1600,
+   "size": 40,
+   "weight": 700,
+   "text": "Realistic server: requests per second",
+   "at": "Against a server with realistic",
+   "out": "Against a server that answers"
+  },
+  {
+   "type": "bars",
+   "x": 160,
+   "y": 300,
+   "w": 1600,
+   "max": 7000,
+   "label_w": 380,
+   "at": "all three agree",
+   "out": "Against a server that answers",
+   "rows": [
+    {
+     "label": "hey",
+     "value": 6180,
+     "text": "6,180 \u00b7 6,042",
+     "tone": "muted"
+    },
+    {
+     "label": "bombardier",
+     "value": 6279,
+     "text": "6,279 \u00b7 6,185",
+     "tone": "sky"
+    },
+    {
+     "label": "whambam",
+     "value": 6111,
+     "text": "6,061 \u00b7 6,111",
+     "tone": "gold"
+    }
+   ]
+  },
+  {
+   "type": "chip",
+   "x": 560,
+   "y": 610,
+   "w": 800,
+   "h": 70,
+   "text": "p50 and p90 within 0.3 ms",
+   "tone": "mint",
+   "at": "within a third",
+   "out": "Against a server that answers"
+  },
+  {
+   "type": "text",
+   "x": 160,
+   "y": 220,
+   "w": 1600,
+   "size": 40,
+   "weight": 700,
+   "text": "Instant server: requests per second (the tool is the limit)",
+   "at": "Against a server that answers"
+  },
+  {
+   "type": "bars",
+   "x": 160,
+   "y": 300,
+   "w": 1600,
+   "max": 240000,
+   "label_w": 380,
+   "at": "the tool becomes the limit",
+   "rows": [
+    {
+     "label": "bombardier",
+     "value": 220794,
+     "text": "220,794 \u00b7 217,595",
+     "tone": "sky",
+     "at": "Bombardier is the fastest"
+    },
+    {
+     "label": "whambam",
+     "value": 151706,
+     "text": "151,362 \u00b7 151,706",
+     "tone": "gold",
+     "at": "whambam does about"
+    },
+    {
+     "label": "hey",
+     "value": 173054,
+     "text": "139,992 \u00b7 173,054",
+     "tone": "muted",
+     "at": "in the same range as hey"
+    }
+   ]
+  },
+  {
+   "type": "chip",
+   "x": 160,
+   "y": 620,
+   "w": 760,
+   "h": 70,
+   "text": "hey run 1: 1,495 port errors",
+   "tone": "coral",
+   "at": "ran out of network ports"
+  },
+  {
+   "type": "chip",
+   "x": 1000,
+   "y": 620,
+   "w": 760,
+   "h": 70,
+   "text": "150k/s: rarely the bottleneck",
+   "tone": "mint",
+   "at": "rarely the bottleneck"
+  }
+ ]
+}

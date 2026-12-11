@@ -1,0 +1,26 @@
+{
+  "title": "whambam Is Also a GitHub Action: Fail the PR When Code Gets Slower #Shorts",
+  "description": "Add one step to your workflow and every pull request gets load-tested against main. In this real demo, one small lookup took p99 from 5.3 ms to 17.3 ms, the check failed, and the required check blocked the merge.\n\nSee the real pull requests: https://github.com/cloudy-native/whambam-action-demo\n\nFree and open source for macOS, Linux and Windows: https://whambam.dev\nSource: {repo_url}\nFull explainer: https://youtu.be/x9BF5ERe7Tw\n\nThe numbers and terminal clips are from real runs. The narration uses an AI clone of the creator's own voice.\n\n#Shorts #LoadTesting #Performance",
+  "tags": [
+    "GitHub Actions",
+    "CI",
+    "continuous integration",
+    "pull request",
+    "performance regression",
+    "whambam",
+    "load testing",
+    "performance testing",
+    "latency",
+    "open source",
+    "rust",
+    "devops",
+    "sre",
+    "Shorts"
+  ],
+  "video": "out/07-short-github-action-VOICE.mp4",
+  "captions": "out/07-short-slower-code.en.srt",
+  "thumbnail": "out/cover.png",
+  "privacy": "private",
+  "category": 28,
+  "synthetic_voice": true
+}

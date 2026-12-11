@@ -1,0 +1,3 @@
+curl ttfb=0.000776s total=0.351340s size=65536
+curl ttfb=0.000429s total=0.349253s size=65536
+curl ttfb=0.000720s total=0.349007s size=65536

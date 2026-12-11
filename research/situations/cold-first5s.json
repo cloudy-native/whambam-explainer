@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "whambam_version": "1.1.0",
+  "target": {
+    "url": "http://127.0.0.1:8092/",
+    "method": "GET",
+    "http_version": "1.1"
+  },
+  "load": {
+    "concurrency": 20,
+    "workers": 20,
+    "requests": null,
+    "duration_secs": 5.0,
+    "pacing": "global",
+    "rate": 300.0,
+    "latency_corrected": true
+  },
+  "summary": {
+    "total_secs": 5.033117125,
+    "requests": 1500,
+    "successes": 1500,
+    "failures": 0,
+    "success_rate": 100.0,
+    "rps": 298.02604683076987,
+    "bytes_received": 42000,
+    "bytes_sent": 93000,
+    "size_per_request": 28,
+    "interrupted": false
+  },
+  "latency_ms": {
+    "min": 18.432,
+    "max": 168.063,
+    "mean": 64.88502933333336,
+    "stdev": 39.543772292104435,
+    "percentiles": {
+      "p10": 28.223,
+      "p25": 34.367,
+      "p50": 47.007,
+      "p75": 98.367,
+      "p90": 131.199,
+      "p95": 142.975,
+      "p99": 158.079,
+      "p99.9": 167.679
+    }
+  },
+  "histogram": [
+    {
+      "le_ms": 33.3951,
+      "count": 329
+    },
+    {
+      "le_ms": 48.3582,
+      "count": 455
+    },
+    {
+      "le_ms": 63.3213,
+      "count": 197
+    },
+    {
+      "le_ms": 78.28439999999999,
+      "count": 65
+    },
+    {
+      "le_ms": 93.2475,
+      "count": 62
+    },
+    {
+      "le_ms": 108.2106,
+      "count": 87
+    },
+    {
+      "le_ms": 123.1737,
+      "count": 95
+    },
+    {
+      "le_ms": 138.1368,
+      "count": 113
+    },
+    {
+      "le_ms": 153.0999,
+      "count": 66
+    },
+    {
+      "le_ms": 168.063,
+      "count": 31
+    }
+  ],
+  "status_codes": {
+    "200": 1500
+  },
+  "errors": {},
+  "adjustments": []
+}

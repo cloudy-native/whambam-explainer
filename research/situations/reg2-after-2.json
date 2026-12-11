@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "whambam_version": "1.1.0",
+  "target": {
+    "url": "http://127.0.0.1:8094/",
+    "method": "GET",
+    "http_version": "1.1"
+  },
+  "load": {
+    "concurrency": 20,
+    "workers": 20,
+    "requests": null,
+    "duration_secs": 6.0,
+    "pacing": "global",
+    "rate": 300.0,
+    "latency_corrected": true
+  },
+  "summary": {
+    "total_secs": 6.017109916,
+    "requests": 1800,
+    "successes": 1800,
+    "failures": 0,
+    "success_rate": 100.0,
+    "rps": 299.1469368398355,
+    "bytes_received": 50400,
+    "bytes_sent": 111600,
+    "size_per_request": 28,
+    "interrupted": false
+  },
+  "latency_ms": {
+    "min": 15.512,
+    "max": 23.439,
+    "mean": 18.892279999999992,
+    "stdev": 1.363423903038882,
+    "percentiles": {
+      "p10": 17.103,
+      "p25": 17.919,
+      "p50": 18.831,
+      "p75": 19.919,
+      "p90": 20.783,
+      "p95": 21.135,
+      "p99": 21.615,
+      "p99.9": 22.591
+    }
+  },
+  "histogram": [
+    {
+      "le_ms": 16.3047,
+      "count": 39
+    },
+    {
+      "le_ms": 17.0974,
+      "count": 138
+    },
+    {
+      "le_ms": 17.890099999999997,
+      "count": 264
+    },
+    {
+      "le_ms": 18.6828,
+      "count": 374
+    },
+    {
+      "le_ms": 19.4755,
+      "count": 374
+    },
+    {
+      "le_ms": 20.2682,
+      "count": 269
+    },
+    {
+      "le_ms": 21.0609,
+      "count": 239
+    },
+    {
+      "le_ms": 21.8536,
+      "count": 94
+    },
+    {
+      "le_ms": 22.6463,
+      "count": 8
+    },
+    {
+      "le_ms": 23.439,
+      "count": 1
+    }
+  ],
+  "status_codes": {
+    "200": 1800
+  },
+  "errors": {},
+  "adjustments": [],
+  "comparison": [
+    {
+      "metric": "rps",
+      "baseline": 299.7616748800688,
+      "current": 299.1469368398355,
+      "change_pct": -0.20507559563084748,
+      "improved": false
+    },
+    {
+      "metric": "success",
+      "baseline": 100.0,
+      "current": 100.0,
+      "change_pct": 0.0,
+      "improved": true
+    },
+    {
+      "metric": "mean",
+      "baseline": 6.962661666666669,
+      "current": 18.892279999999992,
+      "change_pct": 171.33703897240426,
+      "improved": false
+    },
+    {
+      "metric": "p50",
+      "baseline": 6.967,
+      "current": 18.831,
+      "change_pct": 170.28850294244296,
+      "improved": false
+    },
+    {
+      "metric": "p90",
+      "baseline": 8.615,
+      "current": 20.783,
+      "change_pct": 141.2420197330238,
+      "improved": false
+    },
+    {
+      "metric": "p99",
+      "baseline": 10.391,
+      "current": 21.615,
+      "change_pct": 108.01655278606486,
+      "improved": false
+    },
+    {
+      "metric": "p99.9",
+      "baseline": 31.759,
+      "current": 22.591,
+      "change_pct": -28.867407663969264,
+      "improved": true
+    },
+    {
+      "metric": "max",
+      "baseline": 34.591,
+      "current": 23.439,
+      "change_pct": -32.23959989592669,
+      "improved": true
+    }
+  ],
+  "assertions": [
+    {
+      "assertion": "p99<+10%",
+      "metric": "p99",
+      "actual": 21.615,
+      "threshold": 11.430100000000001,
+      "passed": false
+    }
+  ]
+}
